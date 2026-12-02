@@ -1,0 +1,13 @@
+John Doe
+Python Developer
+
+Skills:
+Python, Django, FastAPI, SQL, React
+
+Experience:
+2 years of Python development.
+1 year of experience with Django.
+Worked on REST APIs and database integration.
+
+Education:
+B.Tech Computer Science
